@@ -56,14 +56,14 @@ INSERT INTO Tournee (idMoto, idLivreur, idDepot, idZoneLivraison,dateDebut, date
     VALUES (2, 1, 1, 2,'2026-11-06', '2026-11-06', '09:00', '11:00',30000, 6000);
 
 
--- Panne en janvier
+-- Panne en novembre
 INSERT INTO Panne (idMoto, dateDebut, dateFin, description)
 VALUES (1, '2026-11-10', '2026-11-12', 'Problème de moteur');
 
--- Panne en février
+-- Panne en octobre
 INSERT INTO Panne (idMoto, dateDebut, dateFin, description)
 VALUES (2, '2026-10-05', '2026-10-07', 'Problème de frein');
 
--- Panne qui chevauche deux mois : février et mars
+-- Panne qui chevauche deux mois : novembre et decembre
 INSERT INTO Panne (idMoto, dateDebut, dateFin, description)
-VALUES (3, '2026-10-28', '2026-03-10', 'Problème électrique');
+VALUES (3, '2026-11-28', '2026-12-10', 'Problème électrique');
