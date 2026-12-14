@@ -1,6 +1,6 @@
 ## MODELE LOGIQUE DE DONNEES :
 
-- Tournee
+- Tournee 
     - id
     - idMoto
     - idLivreur
@@ -17,6 +17,11 @@
     - id
     - immatriculation
     - versement minimum
+- Panne 
+    - id
+    - idMoto
+    - date Debut
+    - date Fin
 - Livreur 
     - id
     - nom
@@ -27,3 +32,8 @@
     - id
     - idTournee
     - lieu
+- Trajet
+    - id
+    - idDepot
+    - idZoneLivraison
+    - distance
