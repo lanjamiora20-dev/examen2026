@@ -30,7 +30,7 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | 6/ 6 |
-| 1. Conception de la base | 1/ 8 |
+| 1. Conception de la base | 2/ 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -58,7 +58,7 @@
 |---|---|---|---|---|
 | [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |1 | fait | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [x ] | Modèle logique de données (MLD) rédigé |2 | fait | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
