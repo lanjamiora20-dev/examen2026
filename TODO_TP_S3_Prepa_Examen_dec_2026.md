@@ -60,8 +60,8 @@
 | [ x] | Modèle conceptuel de données (MCD) dessiné |2 | fait | |
 | [x ] | Modèle logique de données (MLD) rédigé |1 | fait | |
 | [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison |1 | fait | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |1 | À faire | |
+| [x ] | Distance en km définie par couple (dépôt de départ, zone de livraison) |1 | faire | |
+| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |1 | faire | |
 | [x ] | Table des pannes de moto (date de début, date de fin) | 1| fait | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
