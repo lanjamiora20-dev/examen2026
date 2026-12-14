@@ -29,8 +29,8 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 5/ 6 |
-| 1. Conception de la base | / 8 |
+| 0. Préparation | 6/ 6 |
+| 1. Conception de la base | 1/ 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -48,7 +48,7 @@
 | [x ] | Dépôt Git créé et partagé avec l'enseignant |etudiant 2 | fait | |
 | [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Etudiant 1,Etudiant 2 | fait | |
 | [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |etudiant 1 | fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x ] | Connexion à la base configurée et testée |etudiant 1,etudiant 2 | fait | |
 | [x ] | Répartition des tâches entre les deux membres du binôme |etudiant 1, etudiant 2 | fait | |
 | [x ] | Lecture complète du sujet et liste des questions au besoin |etudiant 1, etudiant 2 | fait | |
 
@@ -56,7 +56,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |1 | fait | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
