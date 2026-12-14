@@ -29,7 +29,7 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 3/ 6 |
+| 0. Préparation | 4/ 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -49,7 +49,7 @@
 | [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Etudiant 1,Etudiant 2 | fait | |
 | [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |etudiant 1 | fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [x ] | Répartition des tâches entre les deux membres du binôme |etudiant 1, etudiant 2 | fait | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données
