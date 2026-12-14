@@ -1,0 +1,29 @@
+## MODELE LOGIQUE DE DONNEES :
+
+- Tournee
+    - id
+    - idMoto
+    - idLivreur
+    - idDepot
+    - idZoneLivraison
+    - DateDebut 
+    - HeureDebut
+    - DateFin
+    - HeureFin
+    - Montant recette ( frais de livraison encaisse )
+    - Montant carburant
+    - versement minimum
+- Moto 
+    - id
+    - immatriculation
+    - versement minimum
+- Livreur 
+    - id
+    - nom
+- Depot 
+    - id
+    - nom
+- Zone de livraison 
+    - id
+    - idTournee
+    - lieu
