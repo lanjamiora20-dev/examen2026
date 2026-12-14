@@ -84,8 +84,8 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 |---|---|---|---|---|
 | [x ] | Formulaire de saisie : date et heure de début |Vola |fait | |
 | [x ] | Formulaire de saisie : date et heure de fin |Vola| fait | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
+| [x ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) |Vola | fait | |
+| [ x] | Formulaire de saisie : montant du carburant |Vola | fait | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité
