@@ -47,3 +47,11 @@ CREATE TABLE Trajets (
     FOREIGN KEY (idZoneLivraison) REFERENCES ZonesLivraison(id),
     UNIQUE(idDepot, idZoneLivraison)
 );
+
+CREATE TABLE salaire(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    versement INT NOT NULL,
+    pourcentage1 DECIMAL NOT NULL,
+    pourcentage2 DEIMAL NOT NULL,
+    dateDebut DATE NOT NULL
+);
