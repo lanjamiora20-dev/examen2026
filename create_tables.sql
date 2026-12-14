@@ -51,7 +51,8 @@ CREATE TABLE Trajets (
 CREATE TABLE salaire(
     id INT PRIMARY KEY AUTO_INCREMENT,
     versement INT NOT NULL,
-    pourcentage1 DECIMAL NOT NULL,
-    pourcentage2 DEIMAL NOT NULL,
-    dateDebut DATE NOT NULL
+    pourcentage1 DECIMAL NOT NULL DEFAULT 25,
+    pourcentage2 DEIMAL NOT NULL DEFAULT 8,
+    dateDebut DATE NOT NULL,
+    dateFin DATE NOT NULL
 );
