@@ -31,7 +31,7 @@
 |---|---|
 | 0. Préparation | 6/ 6 |
 | 1. Conception de la base | 8/ 8 |
-| 2. Jeu de données de test | 1/ 6 |
+| 2. Jeu de données de test | 2/ 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -48,7 +48,7 @@
 | [x ] | Dépôt Git créé et partagé avec l'enseignant |etudiant 2 | fait | |
 | [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Etudiant 1,Etudiant 2 | fait | |
 | [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |etudiant 1 | fait | |
-| [x ] | Connexion à la base configurée et testée |etudiant 1,etudiant 2 | fait | |
+| [x ] | Connexion à la base configurée et testée |etudiant 2 | fait | |
 | [x ] | Répartition des tâches entre les deux membres du binôme |etudiant 1, etudiant 2 | fait | |
 | [x ] | Lecture complète du sujet et liste des questions au besoin |etudiant 1, etudiant 2 | fait | |
 
@@ -74,7 +74,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Script `insert_data.sql` créé |1 | fait | |
 | [x] | Au moins 4 motos et 4 livreurs |1 | fait | |
 | [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |1 | fait | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
+| [x ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
 | [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
 | [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
 
