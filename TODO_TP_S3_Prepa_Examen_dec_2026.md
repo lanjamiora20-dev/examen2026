@@ -45,25 +45,25 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x ] | Dépôt Git créé et partagé avec l'enseignant |etudiant 2 | fait | |
-| [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Etudiant 1,Etudiant 2 | fait | |
-| [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |etudiant 1 | fait | |
-| [x ] | Connexion à la base configurée et testée |etudiant 2 | fait | |
-| [x ] | Répartition des tâches entre les deux membres du binôme |etudiant 1, etudiant 2 | fait | |
-| [x ] | Lecture complète du sujet et liste des questions au besoin |etudiant 1, etudiant 2 | fait | |
+| [x ] | Dépôt Git créé et partagé avec l'enseignant | Vola | fait | |
+| [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Vola,Shaina | fait | |
+| [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Shaina | fait | |
+| [x ] | Connexion à la base configurée et testée |Vola | fait | |
+| [x ] | Répartition des tâches entre les deux membres du binôme |Shaina, Vola | fait | |
+| [x ] | Lecture complète du sujet et liste des questions au besoin |Shaina, Vola | fait | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |1 | fait | |
-| [ x] | Modèle conceptuel de données (MCD) dessiné |2 | fait | |
-| [x ] | Modèle logique de données (MLD) rédigé |1 | fait | |
-| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison |1 | fait | |
-| [x ] | Distance en km définie par couple (dépôt de départ, zone de livraison) |1 | faire | |
-| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |1 | faire | |
-| [x ] | Table des pannes de moto (date de début, date de fin) | 1| fait | |
-| [x ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |2 | fait | |
+| [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Shaina | fait | |
+| [ x] | Modèle conceptuel de données (MCD) dessiné |Vola | fait | |
+| [x ] | Modèle logique de données (MLD) rédigé |Shaina | fait | |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison |Shaina | fait | |
+| [x ] | Distance en km définie par couple (dépôt de départ, zone de livraison) |Shaina | faire | |
+| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Shaina | faire | |
+| [x ] | Table des pannes de moto (date de début, date de fin) | Shaina| fait | |
+| [x ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |Vola | fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,11 +71,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Script `insert_data.sql` créé |1 | fait | |
-| [x] | Au moins 4 motos et 4 livreurs |1 | fait | |
-| [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |1 | fait | |
-| [x ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
+| [x] | Script `insert_data.sql` créé |Shaina | fait | |
+| [x] | Au moins 4 motos et 4 livreurs |Shaina | fait | |
+| [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |Shaina | fait | |
+| [x ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |Vola | À faire | |
+| [x ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |Vola| fait | |
 | [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
 
 ## 3. Saisie des tournées
