@@ -30,7 +30,7 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | 6/ 6 |
-| 1. Conception de la base | 2/ 8 |
+| 1. Conception de la base | 5/ 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -58,11 +58,11 @@
 |---|---|---|---|---|
 | [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |1 | fait | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [x ] | Modèle logique de données (MLD) rédigé |2 | fait | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
+| [x ] | Modèle logique de données (MLD) rédigé |1 | fait | |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison |1 | fait | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |1 | À faire | |
+| [x ] | Table des pannes de moto (date de début, date de fin) | 1| fait | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
